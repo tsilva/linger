@@ -16,5 +16,5 @@ linger = "linger.__main__:main"
 packages = ["linger"]
 
 [tool.uv]
-exclude-newer = "7 days"
+exclude-newer = "24 hours"
 constraint-dependencies = ["mistralai!=2.4.6", "guardrails-ai!=0.10.1"]
