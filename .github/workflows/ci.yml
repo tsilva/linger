@@ -13,6 +13,9 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  secret-scanning:
+    uses: tsilva/.github/.github/workflows/secret-scanning.yml@76f0f5a41cc6ecb8dc37e4764c9b92b722a55502
+
   test:
     name: Python ${{ matrix.python-version }} on macOS
     runs-on: macos-latest
